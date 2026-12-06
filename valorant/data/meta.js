@@ -1,2 +1,2 @@
 /* Sürüm ve güncelleme bilgisi — otomatik üretildi, elle düzenleme */
-window.VAL_META={"checkedAt":"2026-12-05T08:16:44.201Z","gameAt":"2026-12-04T08:16:21.069Z","notesPatch":"13.11","patch":"13.11","statsAt":"2026-12-05","version":{"branch":"release-13.11","build":"13.11.00.6022148","date":"2026-11-24T00:44:09Z"}};
+window.VAL_META={"checkedAt":"2026-12-06T08:00:18.461Z","gameAt":"2026-12-04T08:16:21.069Z","notesPatch":"13.11","patch":"13.11","statsAt":"2026-12-06","version":{"branch":"release-13.11","build":"13.11.00.6022148","date":"2026-11-24T00:44:09Z"}};
